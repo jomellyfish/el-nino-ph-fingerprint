@@ -1,0 +1,16 @@
+# Data cache - do not commit binary/large files
+data/cache/
+data/*.nc
+*.nc
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
